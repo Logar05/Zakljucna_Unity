@@ -1,0 +1,4 @@
+repository "Naloga@LogaritmantodX@cloud"
+  path "/"
+    br "/main"
+    co "/main"
